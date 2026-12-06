@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.51.0
+
+- LaraPaper [0.51.0](https://github.com/usetrmnl/larapaper/releases/tag/0.51.0)
+
 ## 0.50.0
 
 - LaraPaper [0.50.0](https://github.com/usetrmnl/larapaper/releases/tag/0.50.0)
