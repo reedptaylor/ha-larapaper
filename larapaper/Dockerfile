@@ -5,6 +5,7 @@ FROM ghcr.io/usetrmnl/larapaper:0.52.1
 USER root
 
 COPY --chmod=755 20-ha-persist.sh /etc/entrypoint.d/20-ha-persist.sh
+COPY --chmod=755 60-ha-permissions.sh /etc/entrypoint.d/60-ha-permissions.sh
 
 # Ingress sidebar support: see app/HomeAssistant.
 COPY --chown=www-data:www-data app/HomeAssistant /var/www/html/app/HomeAssistant
