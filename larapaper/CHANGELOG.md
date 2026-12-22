@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.52.2
+
+- LaraPaper [0.52.2](https://github.com/usetrmnl/larapaper/releases/tag/0.52.2)
+
 ## 0.52.1.1
 
 - Fix 500s in the web UI when Livewire's compile cache ends up owned by root
